@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal development catalog connecting needs, games, and reflective practice.">
+  <title>Eudaimon — Development catalog</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Eudaimon home"><span class="mark" aria-hidden="true">E</span> Eudaimon</a>
+      <nav aria-label="Main navigation">
+        <a href="#home" data-nav="home">Overview</a>
+        <a href="#needs" data-nav="needs">Needs</a>
+        <a href="#games" data-nav="games">Games</a>
+        <a href="#queue" data-nav="queue">Queue</a>
+        <a href="#guide" data-nav="guide">Guide</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="shell" tabindex="-1">
+    <p role="status">Loading the catalog…</p>
+  </main>
+  <footer class="shell footer">Eudaimon · A catalog for intentional play and reflection</footer>
+  <template id="guide-template">
+    <section class="prose">
+      <p class="eyebrow">Method</p>
+      <h1>Using the catalog</h1>
+      <p>Choose a need that matters to you, find a game with a relevant mechanic, and try a small experiment. Keep or change the choice based on your own experience.</p>
+      <h2>Read the links</h2>
+      <p><strong>Primary</strong> means the mechanic is a central reason to try the game for that need. <strong>Secondary</strong> means the game offers an additional opportunity, often only in a particular mode or with an intentional practice.</p>
+      <h2>Keep sessions manageable</h2>
+      <p>Choose one focus and a comfortable stopping point. A single chart, round, or short run is enough to test the fit. Lower the difficulty, take a break, or stop if the experience becomes draining.</p>
+      <h2>Reflect briefly</h2>
+      <p>Ask what felt engaging, what felt frustrating, and whether you want to repeat it. A neutral or unpleasant session is useful information. There is no obligation to turn every game into a task.</p>
+      <h2>Limits</h2>
+      <p>This is a map of in-game opportunities. It does not establish that playing a game improves ADHD, anhedonia, physical fitness, or skills outside the game. The physical category covers input coordination and timing.</p>
+      <p><a href="./guide.md">Read the full project guide</a> · <a href="./catalog.md">Read the complete catalog</a></p>
+    </section>
+  </template>
+</body>
+</html>

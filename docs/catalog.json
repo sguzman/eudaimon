@@ -1,0 +1,876 @@
+{
+  "version": 1,
+  "domains": [
+    {
+      "id": "emotional",
+      "name": "Emotional",
+      "description": "Recognizing feelings and choosing how to respond to them."
+    },
+    {
+      "id": "cognitive",
+      "name": "Intellectual",
+      "description": "Processing information, learning and reasoning."
+    },
+    {
+      "id": "physical",
+      "name": "Physical",
+      "description": "Practicing movement and coordination within the game."
+    },
+    {
+      "id": "motivation",
+      "name": "Motivation and enjoyment",
+      "description": "Exploring interest, initiation and satisfying engagement."
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "description": "Practicing interaction with other people when the mode supports it."
+    },
+    {
+      "id": "creative",
+      "name": "Creative",
+      "description": "Experimenting, imagining and making choices with open outcomes."
+    },
+    {
+      "id": "self-management",
+      "name": "Self-management",
+      "description": "Managing goals, effort, time and recovery."
+    }
+  ],
+  "needs": [
+    {
+      "id": "emotion-awareness",
+      "domain": "emotional",
+      "name": "Emotion awareness",
+      "description": "Notice and name feelings during play."
+    },
+    {
+      "id": "frustration-tolerance",
+      "domain": "emotional",
+      "name": "Frustration tolerance",
+      "description": "Respond to setbacks without feeling obliged to continue."
+    },
+    {
+      "id": "emotional-regulation",
+      "domain": "emotional",
+      "name": "Emotional regulation",
+      "description": "Try a chosen response when emotional intensity rises."
+    },
+    {
+      "id": "confidence",
+      "domain": "emotional",
+      "name": "Confidence",
+      "description": "Notice specific improvements and build willingness to try."
+    },
+    {
+      "id": "uncertainty-tolerance",
+      "domain": "emotional",
+      "name": "Tolerance of uncertainty",
+      "description": "Act with incomplete information and revise when needed."
+    },
+    {
+      "id": "competitive-composure",
+      "domain": "emotional",
+      "name": "Competitive composure",
+      "description": "Notice reactions to winning, losing and pressure."
+    },
+    {
+      "id": "enjoyment-awareness",
+      "domain": "emotional",
+      "name": "Enjoyment awareness",
+      "description": "Notice whether an activity feels pleasant, neutral or draining."
+    },
+    {
+      "id": "sustained-attention",
+      "domain": "cognitive",
+      "name": "Sustained attention",
+      "description": "Maintain focus on a chosen task over a bounded interval."
+    },
+    {
+      "id": "selective-attention",
+      "domain": "cognitive",
+      "name": "Selective attention",
+      "description": "Prioritize relevant cues amid distractions."
+    },
+    {
+      "id": "attention-switching",
+      "domain": "cognitive",
+      "name": "Attention switching",
+      "description": "Shift focus between tasks or sources of information."
+    },
+    {
+      "id": "working-memory",
+      "domain": "cognitive",
+      "name": "Working memory",
+      "description": "Hold and update a small amount of information while acting."
+    },
+    {
+      "id": "pattern-recognition",
+      "domain": "cognitive",
+      "name": "Pattern recognition",
+      "description": "Identify recurring structures or sequences."
+    },
+    {
+      "id": "spatial-reasoning",
+      "domain": "cognitive",
+      "name": "Spatial reasoning",
+      "description": "Reason about positions, rotations and possible paths."
+    },
+    {
+      "id": "planning",
+      "domain": "cognitive",
+      "name": "Planning",
+      "description": "Choose steps toward a goal over multiple turns or phases."
+    },
+    {
+      "id": "decision-making",
+      "domain": "cognitive",
+      "name": "Decision-making",
+      "description": "Select an action among competing options."
+    },
+    {
+      "id": "inhibitory-control",
+      "domain": "cognitive",
+      "name": "Inhibitory control",
+      "description": "Withhold a tempting response when it is poorly timed."
+    },
+    {
+      "id": "adaptability",
+      "domain": "cognitive",
+      "name": "Cognitive flexibility",
+      "description": "Change a strategy when the situation changes."
+    },
+    {
+      "id": "problem-solving",
+      "domain": "cognitive",
+      "name": "Problem-solving",
+      "description": "Test possible solutions to a defined challenge."
+    },
+    {
+      "id": "resource-allocation",
+      "domain": "cognitive",
+      "name": "Resource allocation",
+      "description": "Distribute limited resources among competing needs."
+    },
+    {
+      "id": "rhythm",
+      "domain": "physical",
+      "name": "Rhythm",
+      "description": "Align actions to a recurring beat or timing pattern."
+    },
+    {
+      "id": "timing",
+      "domain": "physical",
+      "name": "Timing",
+      "description": "Execute an action in a particular window."
+    },
+    {
+      "id": "reaction",
+      "domain": "physical",
+      "name": "Reaction",
+      "description": "Respond to a newly observed cue."
+    },
+    {
+      "id": "precision",
+      "domain": "physical",
+      "name": "Input precision",
+      "description": "Choose accurate inputs or positions."
+    },
+    {
+      "id": "hand-coordination",
+      "domain": "physical",
+      "name": "Hand coordination",
+      "description": "Coordinate inputs across fingers or hands."
+    },
+    {
+      "id": "movement-sequencing",
+      "domain": "physical",
+      "name": "Movement sequencing",
+      "description": "Execute a series of inputs in order."
+    },
+    {
+      "id": "visual-motor",
+      "domain": "physical",
+      "name": "Visual-motor coordination",
+      "description": "Use visual information to guide an input."
+    },
+    {
+      "id": "motor-consistency",
+      "domain": "physical",
+      "name": "Motor consistency",
+      "description": "Repeat an input pattern reliably across attempts."
+    },
+    {
+      "id": "task-initiation",
+      "domain": "motivation",
+      "name": "Task initiation",
+      "description": "Begin an activity with a manageable first step."
+    },
+    {
+      "id": "curiosity",
+      "domain": "motivation",
+      "name": "Curiosity",
+      "description": "Explore unfamiliar mechanics or possibilities."
+    },
+    {
+      "id": "intrinsic-enjoyment",
+      "domain": "motivation",
+      "name": "Intrinsic enjoyment",
+      "description": "Identify activities worth doing for their own sake."
+    },
+    {
+      "id": "goal-setting",
+      "domain": "motivation",
+      "name": "Goal setting",
+      "description": "Choose a specific attainable target for a session."
+    },
+    {
+      "id": "persistence",
+      "domain": "motivation",
+      "name": "Persistence",
+      "description": "Return to a chosen challenge when it still feels worthwhile."
+    },
+    {
+      "id": "reward-awareness",
+      "domain": "motivation",
+      "name": "Reward awareness",
+      "description": "Notice which kinds of feedback feel satisfying."
+    },
+    {
+      "id": "variety",
+      "domain": "motivation",
+      "name": "Variety",
+      "description": "Try a different activity or approach when repetition loses appeal."
+    },
+    {
+      "id": "cooperation",
+      "domain": "social",
+      "name": "Cooperation",
+      "description": "Coordinate with another player toward a shared goal."
+    },
+    {
+      "id": "competitive-reading",
+      "domain": "social",
+      "name": "Opponent reading",
+      "description": "Infer an opponent’s habits from observed actions."
+    },
+    {
+      "id": "communication",
+      "domain": "social",
+      "name": "Communication",
+      "description": "Share concise information or plans with teammates."
+    },
+    {
+      "id": "sportsmanship",
+      "domain": "social",
+      "name": "Sportsmanship",
+      "description": "Interact respectfully during competition."
+    },
+    {
+      "id": "feedback",
+      "domain": "social",
+      "name": "Feedback exchange",
+      "description": "Give or receive specific, constructive feedback."
+    },
+    {
+      "id": "experimentation",
+      "domain": "creative",
+      "name": "Experimentation",
+      "description": "Try a new approach and observe what happens."
+    },
+    {
+      "id": "creative-expression",
+      "domain": "creative",
+      "name": "Creative expression",
+      "description": "Express a personal style through choices or creations."
+    },
+    {
+      "id": "composition",
+      "domain": "creative",
+      "name": "Composition",
+      "description": "Arrange elements into an intentional whole."
+    },
+    {
+      "id": "exploration",
+      "domain": "creative",
+      "name": "Exploration",
+      "description": "Investigate a space or system without a fixed solution."
+    },
+    {
+      "id": "improvisation",
+      "domain": "creative",
+      "name": "Improvisation",
+      "description": "Invent an approach in response to changing conditions."
+    },
+    {
+      "id": "time-bounding",
+      "domain": "self-management",
+      "name": "Time management",
+      "description": "Set and observe a comfortable session boundary."
+    },
+    {
+      "id": "pacing",
+      "domain": "self-management",
+      "name": "Pacing",
+      "description": "Adjust effort or difficulty to a sustainable level."
+    },
+    {
+      "id": "breaks",
+      "domain": "self-management",
+      "name": "Taking breaks",
+      "description": "Pause or stop when fatigue or discomfort appears."
+    },
+    {
+      "id": "reflection",
+      "domain": "self-management",
+      "name": "Reflection",
+      "description": "Review an attempt and identify one useful observation."
+    },
+    {
+      "id": "progress-tracking",
+      "domain": "self-management",
+      "name": "Progress tracking",
+      "description": "Record meaningful changes over repeated attempts."
+    },
+    {
+      "id": "prioritization",
+      "domain": "self-management",
+      "name": "Prioritization",
+      "description": "Choose one goal when several compete for attention."
+    }
+  ],
+  "games": [
+    {
+      "id": "osu-mania",
+      "title": "osu!mania",
+      "source": "https://osu.ppy.sh/wiki/en/Game_mode/osu%21mania",
+      "practice": "Try one comfortable chart. Focus on timing accuracy before increasing speed.",
+      "links": [
+        {
+          "need": "rhythm",
+          "role": "primary",
+          "reason": "Hit notes in time with the chart and its music."
+        },
+        {
+          "need": "timing",
+          "role": "primary",
+          "reason": "Each note has an input timing window."
+        },
+        {
+          "need": "hand-coordination",
+          "role": "secondary",
+          "reason": "Multiple lanes require coordinated key presses."
+        },
+        {
+          "need": "motor-consistency",
+          "role": "secondary",
+          "reason": "Repeated patterns give a way to observe consistency."
+        },
+        {
+          "need": "selective-attention",
+          "role": "secondary",
+          "reason": "Follow relevant notes across lanes."
+        }
+      ]
+    },
+    {
+      "id": "ninja-gaiden-ragebound",
+      "title": "NINJA GAIDEN: Ragebound",
+      "source": "https://www.dotemu.com/games/ninja-gaiden-ragebound/",
+      "practice": "Repeat a short section and notice whether mistakes come from timing, position or input choice.",
+      "links": [
+        {
+          "need": "timing",
+          "role": "primary",
+          "reason": "Attacks and jumps need to match enemy and platform timing."
+        },
+        {
+          "need": "reaction",
+          "role": "primary",
+          "reason": "Respond to hazards and enemy attacks as they appear."
+        },
+        {
+          "need": "precision",
+          "role": "primary",
+          "reason": "Position jumps and attacks to reach their targets."
+        },
+        {
+          "need": "visual-motor",
+          "role": "secondary",
+          "reason": "Translate on-screen cues into movement and attacks."
+        },
+        {
+          "need": "frustration-tolerance",
+          "role": "secondary",
+          "reason": "A retry can be used to practice a chosen response to a mistake."
+        }
+      ]
+    },
+    {
+      "id": "guilty-gear-strive",
+      "title": "Guilty Gear -Strive-",
+      "source": "https://www.guiltygear.com/ggst/en/howto/",
+      "practice": "Practice one defensive response in training, then try to recognize the opportunity in a match.",
+      "links": [
+        {
+          "need": "competitive-composure",
+          "role": "primary",
+          "reason": "Matches provide opportunities to notice reactions under pressure."
+        },
+        {
+          "need": "competitive-reading",
+          "role": "primary",
+          "reason": "Observe an opponent’s habits and adapt your response."
+        },
+        {
+          "need": "timing",
+          "role": "secondary",
+          "reason": "Attack and defense choices depend on timing windows."
+        },
+        {
+          "need": "inhibitory-control",
+          "role": "secondary",
+          "reason": "Wait for an opening instead of always pressing a button."
+        },
+        {
+          "need": "frustration-tolerance",
+          "role": "secondary",
+          "reason": "Review a lost exchange before choosing the next attempt."
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-fighterz",
+      "title": "DRAGON BALL FighterZ",
+      "source": "https://www.bandainamcoent.com/games/dragon-ball-fighterz",
+      "practice": "Choose one character and rehearse a short sequence before exploring team choices.",
+      "links": [
+        {
+          "need": "movement-sequencing",
+          "role": "primary",
+          "reason": "Practice input sequences and character actions."
+        },
+        {
+          "need": "competitive-reading",
+          "role": "secondary",
+          "reason": "Observe defensive and offensive habits in versus play."
+        },
+        {
+          "need": "working-memory",
+          "role": "secondary",
+          "reason": "Remember which team options are available during an exchange."
+        },
+        {
+          "need": "timing",
+          "role": "secondary",
+          "reason": "Coordinate attacks and team actions."
+        }
+      ]
+    },
+    {
+      "id": "street-fighter-6",
+      "title": "Street Fighter 6",
+      "source": "https://news.capcomusa.com/2022/06/02/street-fighter-6-redefines-the-genre-in-2023/",
+      "practice": "Use training mode to rehearse a response to one visible attack, then test it in a casual match.",
+      "links": [
+        {
+          "need": "competitive-reading",
+          "role": "primary",
+          "reason": "Observe spacing and patterns in an opponent’s choices."
+        },
+        {
+          "need": "reaction",
+          "role": "secondary",
+          "reason": "Practice responding to a visible cue when there is time to react."
+        },
+        {
+          "need": "inhibitory-control",
+          "role": "secondary",
+          "reason": "Avoid spending a resource or committing to an unsafe action without a reason."
+        },
+        {
+          "need": "competitive-composure",
+          "role": "secondary",
+          "reason": "Notice how pressure affects choices across rounds."
+        }
+      ]
+    },
+    {
+      "id": "tetr-io",
+      "title": "TETR.IO",
+      "source": "https://tetr.io/",
+      "practice": "Try a short solo sprint and review one placement that created a hole.",
+      "links": [
+        {
+          "need": "spatial-reasoning",
+          "role": "primary",
+          "reason": "Mentally rotate pieces and consider placements on the board."
+        },
+        {
+          "need": "planning",
+          "role": "secondary",
+          "reason": "Consider how a placement affects future pieces."
+        },
+        {
+          "need": "pattern-recognition",
+          "role": "secondary",
+          "reason": "Recognize recurring board shapes."
+        },
+        {
+          "need": "timing",
+          "role": "secondary",
+          "reason": "At higher speeds, place pieces within shorter windows."
+        }
+      ]
+    },
+    {
+      "id": "tetris-effect-connected",
+      "title": "Tetris Effect: Connected",
+      "source": "https://www.playstation.com/en-us/games/tetris-effect/",
+      "practice": "Try a stage with comfortable effects settings and notice whether the audiovisual feedback is enjoyable.",
+      "links": [
+        {
+          "need": "spatial-reasoning",
+          "role": "primary",
+          "reason": "Rotate and place pieces to form lines."
+        },
+        {
+          "need": "intrinsic-enjoyment",
+          "role": "secondary",
+          "reason": "The evolving audiovisual presentation offers a way to notice personal enjoyment."
+        },
+        {
+          "need": "planning",
+          "role": "secondary",
+          "reason": "Consider upcoming placements while building the board."
+        },
+        {
+          "need": "cooperation",
+          "role": "secondary",
+          "reason": "Connected multiplayer offers cooperative play when available to you."
+        }
+      ]
+    },
+    {
+      "id": "dead-cells",
+      "title": "Dead Cells",
+      "source": "https://motiontwin.com/presskit/81",
+      "practice": "Try a short run with one weapon and note a situation where a different approach helped.",
+      "links": [
+        {
+          "need": "adaptability",
+          "role": "primary",
+          "reason": "Adjust to changing equipment and encounters across runs."
+        },
+        {
+          "need": "reaction",
+          "role": "secondary",
+          "reason": "Respond to attacks and hazards."
+        },
+        {
+          "need": "resource-allocation",
+          "role": "secondary",
+          "reason": "Choose between available upgrades and equipment."
+        },
+        {
+          "need": "frustration-tolerance",
+          "role": "secondary",
+          "reason": "Notice whether a failed run suggests a useful change."
+        }
+      ]
+    },
+    {
+      "id": "hades",
+      "title": "Hades",
+      "source": "https://www.supergiantgames.com/games/hades/",
+      "practice": "Choose one unfamiliar boon or weapon combination and observe how it changes a run.",
+      "links": [
+        {
+          "need": "adaptability",
+          "role": "primary",
+          "reason": "Adjust a run to the abilities and encounters you receive."
+        },
+        {
+          "need": "resource-allocation",
+          "role": "secondary",
+          "reason": "Choose among upgrades and resources during a run."
+        },
+        {
+          "need": "curiosity",
+          "role": "secondary",
+          "reason": "Explore different combinations and story interactions."
+        },
+        {
+          "need": "persistence",
+          "role": "secondary",
+          "reason": "Decide whether another attempt is appealing after a setback."
+        }
+      ]
+    },
+    {
+      "id": "ultrakill",
+      "title": "ULTRAKILL",
+      "source": "https://store.steampowered.com/app/1229490/ULTRAKILL/",
+      "practice": "Replay a short encounter using two movement or weapon options and compare the results.",
+      "links": [
+        {
+          "need": "visual-motor",
+          "role": "primary",
+          "reason": "Use visual cues to aim and move through encounters."
+        },
+        {
+          "need": "reaction",
+          "role": "secondary",
+          "reason": "Respond to threats while moving."
+        },
+        {
+          "need": "attention-switching",
+          "role": "secondary",
+          "reason": "Shift between movement, aiming and available weapons."
+        },
+        {
+          "need": "improvisation",
+          "role": "secondary",
+          "reason": "Try different combinations of movement and attacks."
+        }
+      ]
+    },
+    {
+      "id": "ghostrunner",
+      "title": "Ghostrunner",
+      "source": "https://store.steampowered.com/app/1139900/Ghostrunner",
+      "practice": "Plan one route through a short section, then adjust it after a failed attempt.",
+      "links": [
+        {
+          "need": "spatial-reasoning",
+          "role": "primary",
+          "reason": "Map movement through platforms and obstacles."
+        },
+        {
+          "need": "precision",
+          "role": "primary",
+          "reason": "Execute jumps and movement along a demanding route."
+        },
+        {
+          "need": "planning",
+          "role": "secondary",
+          "reason": "Choose a sequence of actions before committing."
+        },
+        {
+          "need": "timing",
+          "role": "secondary",
+          "reason": "Time movement around hazards and attacks."
+        }
+      ]
+    },
+    {
+      "id": "age-of-empires-2-de",
+      "title": "Age of Empires II: Definitive Edition",
+      "source": "https://www.ageofempires.com/games/aoeiide/",
+      "practice": "Start with a tutorial or a low-pressure match and focus on one resource decision.",
+      "links": [
+        {
+          "need": "planning",
+          "role": "primary",
+          "reason": "Plan economic development and military goals over time."
+        },
+        {
+          "need": "resource-allocation",
+          "role": "primary",
+          "reason": "Assign villagers and spend resources on competing priorities."
+        },
+        {
+          "need": "attention-switching",
+          "role": "secondary",
+          "reason": "Move between economy, scouting and military tasks."
+        },
+        {
+          "need": "decision-making",
+          "role": "secondary",
+          "reason": "Choose responses to information about the map and opponent."
+        },
+        {
+          "need": "working-memory",
+          "role": "secondary",
+          "reason": "Track goals and information while the simulation continues."
+        }
+      ]
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "source": "https://www.minecraft.net/en-us/article/what-minecraft",
+      "practice": "In Creative mode, build a small space around one visual idea and revise one detail.",
+      "links": [
+        {
+          "need": "creative-expression",
+          "role": "primary",
+          "reason": "Choose a visual style and express it through a build."
+        },
+        {
+          "need": "composition",
+          "role": "primary",
+          "reason": "Arrange shapes, colors and spaces into an intentional structure."
+        },
+        {
+          "need": "experimentation",
+          "role": "secondary",
+          "reason": "Try materials and layouts, then revise the result."
+        },
+        {
+          "need": "exploration",
+          "role": "secondary",
+          "reason": "Investigate a world at your own pace."
+        },
+        {
+          "need": "cooperation",
+          "role": "secondary",
+          "reason": "In shared worlds, coordinate building tasks with other players."
+        }
+      ]
+    },
+    {
+      "id": "portal-2",
+      "title": "Portal 2",
+      "source": "https://store.steampowered.com/app/620/Portal_2/",
+      "practice": "Try a puzzle room. In co-op, describe a proposed solution to your partner before acting.",
+      "links": [
+        {
+          "need": "problem-solving",
+          "role": "primary",
+          "reason": "Test how portals and objects can solve a room."
+        },
+        {
+          "need": "spatial-reasoning",
+          "role": "primary",
+          "reason": "Reason about positions and paths through portals."
+        },
+        {
+          "need": "communication",
+          "role": "secondary",
+          "reason": "In co-op, describe observations and coordinate actions."
+        },
+        {
+          "need": "cooperation",
+          "role": "secondary",
+          "reason": "Co-op rooms require two players to coordinate their actions."
+        },
+        {
+          "need": "planning",
+          "role": "secondary",
+          "reason": "Sequence several actions before testing a solution."
+        }
+      ]
+    },
+    {
+      "id": "factorio",
+      "title": "Factorio",
+      "source": "https://www.factorio.com/",
+      "practice": "Build a small production line and identify one bottleneck before expanding it.",
+      "links": [
+        {
+          "need": "resource-allocation",
+          "role": "primary",
+          "reason": "Allocate materials and production capacity among competing tasks."
+        },
+        {
+          "need": "planning",
+          "role": "primary",
+          "reason": "Design and expand a production system over time."
+        },
+        {
+          "need": "problem-solving",
+          "role": "secondary",
+          "reason": "Investigate a bottleneck and test a change."
+        },
+        {
+          "need": "experimentation",
+          "role": "secondary",
+          "reason": "Compare alternate layouts and observe their output."
+        },
+        {
+          "need": "composition",
+          "role": "secondary",
+          "reason": "Arrange machines and transport routes into a coherent layout."
+        }
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "game": "osu-mania",
+      "status": "playing",
+      "note": "Current rhythm and timing practice."
+    },
+    {
+      "game": "ninja-gaiden-ragebound",
+      "status": "playing",
+      "note": "Current timing, reaction and precision practice."
+    },
+    {
+      "game": "guilty-gear-strive",
+      "status": "next",
+      "note": "Suggested first fighting game to trial for opponent reading and composure."
+    },
+    {
+      "game": "dead-cells",
+      "status": "next",
+      "note": "Trial adaptive decisions in short attempts."
+    },
+    {
+      "game": "hades",
+      "status": "next",
+      "note": "Trial choices and experimentation across runs."
+    },
+    {
+      "game": "tetr-io",
+      "status": "consider",
+      "note": "A spatial puzzle option for short sessions."
+    },
+    {
+      "game": "tetris-effect-connected",
+      "status": "consider",
+      "note": "Explore whether the presentation makes play enjoyable."
+    },
+    {
+      "game": "dragon-ball-fighterz",
+      "status": "consider",
+      "note": "Alternative fighting game if team mechanics appeal."
+    },
+    {
+      "game": "street-fighter-6",
+      "status": "consider",
+      "note": "Alternative for spacing and defensive practice."
+    },
+    {
+      "game": "ultrakill",
+      "status": "consider",
+      "note": "Explore movement and aiming combinations."
+    },
+    {
+      "game": "ghostrunner",
+      "status": "consider",
+      "note": "Explore route planning and precise execution."
+    },
+    {
+      "game": "age-of-empires-2-de",
+      "status": "consider",
+      "note": "Later option for longer-horizon planning."
+    },
+    {
+      "game": "minecraft",
+      "status": "consider",
+      "note": "A low-pressure creative option in Creative mode."
+    },
+    {
+      "game": "portal-2",
+      "status": "consider",
+      "note": "A puzzle option, especially if cooperative play appeals."
+    },
+    {
+      "game": "factorio",
+      "status": "consider",
+      "note": "A longer planning and systems option for later."
+    }
+  ]
+}
