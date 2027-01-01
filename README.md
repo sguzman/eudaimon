@@ -1,7 +1,5 @@
 # Eudaimon
 
-**[Open the live Eudaimon site](https://eudaimon.tranquiloatcake128.chatgpt.site/)**
-
 A personal development catalog for intentional play. Eudaimon connects development needs to games, explains each connection, and maintains a flexible game queue.
 
 ## Explore
@@ -33,13 +31,11 @@ node --test
 
 The website reads the JSON directly. Commit the JSON and regenerated Markdown together.
 
-## Website hosting
+## GitHub Pages hosting
 
-The live site is a published copy of the files in `docs/`. Changes to the repository require refreshing and republishing that copy. The catalog in `docs/catalog.json` remains the source of truth.
+The intended site URL is https://sguzman.github.io/eudaimon/ once publishing is enabled.
 
-## Optional GitHub Pages hosting
-
-In the repository settings, open **Pages** and select **Deploy from a branch**. Choose the `main` branch and the `/docs` folder, then save. GitHub will display the site URL after publishing. The site uses relative paths so it can run under a repository URL.
+In the [repository Pages settings](https://github.com/sguzman/eudaimon/settings/pages), open **Pages** and select **Deploy from a branch**. Choose the `main` branch and the `/docs` folder, then save. GitHub will display the site URL after publishing. The site uses relative paths so it can run under a repository URL.
 
 ## Scope
 
