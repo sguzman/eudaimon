@@ -20,10 +20,33 @@ function home() {
     '<h2>Development domains</h2><p class="muted">' + catalog.needs.length + ' needs · ' +
     catalog.games.length + ' games · ' + mapped + ' needs with a game link</p><div class="grid">' +
     catalog.domains.map(d => '<article class="card"><p class="eyebrow">' +
-      catalog.needs.filter(n => n.domain === d.id).length + ' needs</p><h3><a href="#needs?domain=' +
+      catalog.needs.filter(n => n.domain === d.id).length + ' needs</p><h3><a href="#domain/' +
       esc(d.id) + '">' + esc(d.name) + '</a></h3><p>' + esc(d.description) + '</p></article>').join('') +
     '</div><h2>How to use it</h2><p>Pick a need, inspect a game’s reasoning, then try one short session. ' +
     '<a href="#guide">Read the guide</a> for the method and its limits.</p>';
+}
+
+function domainsView() {
+  main.innerHTML = '<p class="eyebrow">Catalog</p><h1>Development domains</h1>' +
+    '<p class="muted">Choose a domain to explore its needs and matching games.</p><div class="grid">' +
+    catalog.domains.map(d => '<article class="card"><p class="eyebrow">' +
+      catalog.needs.filter(n => n.domain === d.id).length + ' needs</p><h3><a href="#domain/' +
+      esc(d.id) + '">' + esc(d.name) + '</a></h3><p>' + esc(d.description) + '</p></article>').join('') + '</div>';
+}
+
+function domainView(id) {
+  const domain = domainOf(id);
+  if (!domain) {
+    main.innerHTML = '<h1>Domain not found</h1><p><a href="#domains">All domains</a></p>';
+    return;
+  }
+  const needs = catalog.needs.filter(n => n.domain === id);
+  const games = catalog.games.filter(g => g.links.some(l => needs.some(n => n.id === l.need)));
+  main.innerHTML = '<p class="eyebrow">Development domain</p><h1>' + esc(domain.name) +
+    '</h1><p>' + esc(domain.description) + '</p><h2>Needs</h2><div class="grid">' +
+    needs.map(needCard).join('') + '</div><h2>Matching games</h2><div class="grid">' +
+    (games.length ? games.map(gameCard).join('') : '<p>No games mapped yet.</p>') +
+    '</div><p><a href="#domains">All domains</a></p>';
 }
 
 function needCard(need) {
@@ -36,7 +59,7 @@ function needCard(need) {
 
 function gameCard(game) {
   return '<article class="card"><h3>' + gameLink(game) + '</h3><p class="meta">' +
-    game.links.map(l => tag(needOf(l.need).name)).join('') + '</p><p>' + esc(game.practice) + '</p></article>';
+    game.links.map(l => '<a class="tag" href="#need/' + esc(l.need) + '">' + esc(needOf(l.need).name) + '</a>').join('') + '</p><p>' + esc(game.practice) + '</p></article>';
 }
 
 function listView(kind, selected) {
@@ -110,12 +133,14 @@ function route() {
   if (hash === 'content') { main.focus(); return; }
   const [path, query = ''] = hash.split('?');
   const [page, id] = path.split('/');
-  const active = page === 'need' ? 'needs' : page === 'game' ? 'games' : page;
+  const active = page === 'need' ? 'needs' : page === 'game' ? 'games' : page === 'domain' ? 'domains' : page;
   document.querySelectorAll('[data-nav]').forEach(a => {
     if (a.dataset.nav === active) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
   if (page === 'home') home();
+  else if (page === 'domains') domainsView();
+  else if (page === 'domain') domainView(id);
   else if (page === 'needs' || page === 'games') listView(page, new URLSearchParams(query).get('domain'));
   else if (page === 'need' || page === 'game') detail(page, id);
   else if (page === 'queue') queue();
