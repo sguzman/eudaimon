@@ -38,6 +38,13 @@ test('catalog views render and cross-link through the application routes', async
     globalThis.fetch = async () => ({ ok: true, json: async () => data });
     await import('../docs/app.mjs');
     assert.match(main.innerHTML, /Play with intention/);
+    location.hash = '#domains';
+    events.hashchange();
+    assert.match(main.innerHTML, /Development domains/);
+    location.hash = '#domain/physical';
+    events.hashchange();
+    assert.match(main.innerHTML, /Matching games/);
+    assert.match(main.innerHTML, /osu!mania/);
     location.hash = '#needs?domain=physical';
     events.hashchange();
     assert.equal(main.querySelector('#domain').value, 'physical');
