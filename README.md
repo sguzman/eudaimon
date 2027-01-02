@@ -44,3 +44,7 @@ The catalog describes opportunities to practice within games. It does not establ
 ## Game artwork
 
 Game cards use small local WebP thumbnails in `docs/covers/`. Each game’s `cover` entry records its image path, source and credit. The game detail page links to that credit. Where a store cover is unavailable, the catalog uses a publisher logo or key art. Keep artwork rights with their respective owners and review permissions before reuse outside this catalog.
+
+## Theme
+
+The website defaults to the system color preference. The header’s Theme selector can switch to Day or Night, and the choice is stored in the browser when storage is available.

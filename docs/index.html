@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A personal development catalog connecting needs, games, and reflective practice.">
   <title>Eudaimon — Development catalog</title>
+  <script src="./theme.js"></script>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
 </head>
@@ -21,6 +22,13 @@
         <a href="#queue" data-nav="queue">Queue</a>
         <a href="#guide" data-nav="guide">Guide</a>
       </nav>
+      <label class="theme-control" for="theme-select">Theme
+        <select id="theme-select">
+          <option value="system">System</option>
+          <option value="day">Day</option>
+          <option value="night">Night</option>
+        </select>
+      </label>
     </div>
   </header>
   <main id="content" class="shell" tabindex="-1">
