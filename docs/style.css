@@ -69,3 +69,17 @@ input { min-width: min(70vw, 18rem); }
   main { padding-block: 1.25rem; }
   nav a { padding: .35rem .5rem; }
 }
+
+.game-row { display: flex; align-items: flex-start; gap: 1rem; }
+.game-copy { min-width: 0; }
+.game-copy p:last-child { margin-bottom: 0; }
+.game-heading { align-items: center; }
+.cover-frame { position: relative; display: inline-grid; place-items: center; flex: 0 0 auto;
+  overflow: hidden; aspect-ratio: 2 / 3; border-radius: .4rem; background: var(--soft);
+  border: 1px solid var(--line); color: var(--muted); }
+.cover-small { width: 64px; }
+.cover-mini { width: 36px; border-radius: .25rem; }
+.cover-large { width: clamp(72px, 15vw, 112px); }
+.cover-fallback { font-weight: 700; }
+.cover-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cover-frame img[hidden] { display: none; }

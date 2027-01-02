@@ -36,6 +36,14 @@ export function validateCatalog(data) {
     try {
       if (new URL(game.source).protocol !== 'https:') errors.push('Source must use HTTPS: ' + game.id);
     } catch { errors.push('Invalid source URL: ' + game.id); }
+    if (game.cover !== undefined) {
+      const cover = game.cover;
+      if (!cover || typeof cover !== 'object' || cover.path !== 'covers/' + game.id + '.webp' ||
+          !nonempty(cover.credit)) errors.push('Invalid cover metadata: ' + game.id);
+      try {
+        if (new URL(cover?.source).protocol !== 'https:') errors.push('Cover source must use HTTPS: ' + game.id);
+      } catch { errors.push('Invalid cover source: ' + game.id); }
+    }
     if (!Array.isArray(game.links) || !game.links.length) {
       errors.push('Game needs at least one link: ' + game.id);
       continue;

@@ -40,3 +40,7 @@ In the [repository Pages settings](https://github.com/sguzman/eudaimon/settings/
 ## Scope
 
 The catalog describes opportunities to practice within games. It does not establish clinical benefit or improvement in everyday skills. Physical entries cover game input and coordination, not exercise or fitness. Keep personal health information and private session notes outside this public repository.
+
+## Game artwork
+
+Game cards use small local WebP thumbnails in `docs/covers/`. Each game’s `cover` entry records its image path, source and credit. The game detail page links to that credit. Where a store cover is unavailable, the catalog uses a publisher logo or key art. Keep artwork rights with their respective owners and review permissions before reuse outside this catalog.

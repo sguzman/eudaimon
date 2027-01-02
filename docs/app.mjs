@@ -7,6 +7,12 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
 const tag = text => '<span class="tag">' + esc(text) + '</span>';
 const needLink = need => '<a href="#need/' + esc(need.id) + '">' + esc(need.name) + '</a>';
 const gameLink = game => '<a href="#game/' + esc(game.id) + '">' + esc(game.title) + '</a>';
+function coverThumb(game, size = 'small') {
+  const cover = game.cover;
+  const image = cover ? '<img src="./' + esc(cover.path) + '" alt="" loading="lazy" decoding="async">' : '';
+  return '<span class="cover-frame cover-' + size + '" aria-hidden="true"><span class="cover-fallback">' +
+    esc(game.title.charAt(0)) + '</span>' + image + '</span>';
+}
 let catalog;
 const domainOf = id => catalog.domains.find(d => d.id === id);
 const needOf = id => catalog.needs.find(n => n.id === id);
@@ -58,8 +64,10 @@ function needCard(need) {
 }
 
 function gameCard(game) {
-  return '<article class="card"><h3>' + gameLink(game) + '</h3><p class="meta">' +
-    game.links.map(l => '<a class="tag" href="#need/' + esc(l.need) + '">' + esc(needOf(l.need).name) + '</a>').join('') + '</p><p>' + esc(game.practice) + '</p></article>';
+  return '<article class="card"><div class="game-row">' + coverThumb(game) +
+    '<div class="game-copy"><h3>' + gameLink(game) + '</h3><p class="meta">' +
+    game.links.map(l => '<a class="tag" href="#need/' + esc(l.need) + '">' + esc(needOf(l.need).name) + '</a>').join('') +
+    '</p><p>' + esc(game.practice) + '</p></div></div></article>';
 }
 
 function listView(kind, selected) {
@@ -104,12 +112,16 @@ function detail(kind, id) {
     const matches = gamesForNeed(catalog, id);
     main.innerHTML = '<p class="eyebrow">' + esc(domainOf(record.domain).name) + '</p><h1>' +
       esc(record.name) + '</h1><p>' + esc(record.description) + '</p><h2>Related games</h2>' +
-      (matches.length ? '<ul class="detail-list">' + matches.map(m => '<li class="card"><h3>' +
-      gameLink(m.game) + ' ' + tag(m.role) + '</h3><p>' + esc(m.reason) + '</p></li>').join('') + '</ul>'
+      (matches.length ? '<ul class="detail-list">' + matches.map(m => '<li class="card"><div class="game-row">' +
+      coverThumb(m.game, 'mini') + '<div class="game-copy"><h3>' + gameLink(m.game) + ' ' + tag(m.role) +
+      '</h3><p>' + esc(m.reason) + '</p></div></div></li>').join('') + '</ul>'
       : '<p>No games are mapped to this need yet.</p>') + '<p><a href="#needs">All needs</a></p>';
   } else {
-    main.innerHTML = '<p class="eyebrow">Game</p><h1>' + esc(record.title) + '</h1>' +
-      '<p><a href="' + esc(record.source) + '">Game source ↗</a></p><h2>Practice idea</h2><p>' +
+    main.innerHTML = '<div class="game-row game-heading">' + coverThumb(record, 'large') +
+      '<div class="game-copy"><p class="eyebrow">Game</p><h1>' + esc(record.title) + '</h1>' +
+      '<p><a href="' + esc(record.source) + '">Game source ↗</a></p>' +
+      (record.cover ? '<p class="meta"><a href="' + esc(record.cover.source) + '">' + esc(record.cover.credit) + '</a></p>' : '') +
+      '</div></div><h2>Practice idea</h2><p>' +
       esc(record.practice) + '</p><h2>Related needs</h2><ul class="detail-list">' +
       record.links.map(l => '<li class="card"><h3>' + needLink(needOf(l.need)) + ' ' + tag(l.role) +
       '</h3><p>' + esc(l.reason) + '</p></li>').join('') + '</ul><p><a href="#games">All games</a></p>';
@@ -123,8 +135,11 @@ function queue() {
     Object.entries(labels).map(([status, label]) => {
       const items = catalog.queue.filter(q => q.status === status);
       return '<h2>' + label + '</h2>' + (items.length ? '<ol class="detail-list">' +
-        items.map(q => '<li class="card"><h3>' + gameLink(gameOf(q.game)) + '</h3><p>' +
-        esc(q.note) + '</p></li>').join('') + '</ol>' : '<p class="muted">No entries.</p>');
+        items.map(q => {
+          const game = gameOf(q.game);
+          return '<li class="card"><div class="game-row">' + coverThumb(game, 'mini') +
+            '<div class="game-copy"><h3>' + gameLink(game) + '</h3><p>' + esc(q.note) + '</p></div></div></li>';
+        }).join('') + '</ol>' : '<p class="muted">No entries.</p>');
     }).join('');
 }
 
@@ -156,6 +171,9 @@ try {
   const errors = validateCatalog(catalog);
   if (errors.length) throw new Error('Catalog validation failed.');
   window.addEventListener('hashchange', route);
+  document.addEventListener('error', event => {
+    if (event.target?.matches?.('.cover-frame img')) event.target.hidden = true;
+  }, true);
   document.querySelector('.skip').addEventListener('click', event => {
     event.preventDefault();
     main.focus();

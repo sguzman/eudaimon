@@ -66,3 +66,19 @@ test('malformed top-level data returns validation errors', () => {
   assert.ok(validateCatalog(null).length);
   assert.ok(validateCatalog({ version: 1 }).length);
 });
+
+test('cover metadata points to a local WebP and an HTTPS credit source', async () => {
+  for (const game of data.games) {
+    assert.ok(game.cover, 'Missing cover for ' + game.id);
+    const image = await readFile(new URL('../docs/' + game.cover.path, import.meta.url));
+    assert.equal(image.toString('ascii', 0, 4), 'RIFF');
+    assert.equal(image.toString('ascii', 8, 12), 'WEBP');
+    assert.equal(new URL(game.cover.source).protocol, 'https:');
+  }
+});
+
+test('unsafe cover paths are rejected', () => {
+  const changed = copy();
+  changed.games[0].cover.path = '../outside.webp';
+  assert.match(validateCatalog(changed).join('\\n'), /Invalid cover metadata/);
+});

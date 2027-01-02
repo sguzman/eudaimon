@@ -59,6 +59,7 @@ test('catalog views render and cross-link through the application routes', async
     location.hash = '#game/osu-mania';
     events.hashchange();
     assert.match(main.innerHTML, /Rhythm/);
+    assert.match(main.innerHTML, /covers\/osu-mania\.webp/);
     location.hash = '#games';
     events.hashchange();
     main.querySelector('#search').value = 'hades';

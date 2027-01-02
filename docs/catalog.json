@@ -371,7 +371,12 @@
           "role": "secondary",
           "reason": "Follow relevant notes across lanes."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/osu-mania.webp",
+        "source": "https://github.com/ppy/osu/blob/master/assets/lazer.png",
+        "credit": "osu! logo · ppy"
+      }
     },
     {
       "id": "ninja-gaiden-ragebound",
@@ -404,7 +409,12 @@
           "role": "secondary",
           "reason": "A retry can be used to practice a chosen response to a mistake."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/ninja-gaiden-ragebound.webp",
+        "source": "https://store.steampowered.com/app/2542120/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "guilty-gear-strive",
@@ -437,7 +447,12 @@
           "role": "secondary",
           "reason": "Review a lost exchange before choosing the next attempt."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/guilty-gear-strive.webp",
+        "source": "https://store.steampowered.com/app/1384160/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "dragon-ball-fighterz",
@@ -465,7 +480,12 @@
           "role": "secondary",
           "reason": "Coordinate attacks and team actions."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/dragon-ball-fighterz.webp",
+        "source": "https://store.steampowered.com/app/678950/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "street-fighter-6",
@@ -493,7 +513,12 @@
           "role": "secondary",
           "reason": "Notice how pressure affects choices across rounds."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/street-fighter-6.webp",
+        "source": "https://store.steampowered.com/app/1364780/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "tetr-io",
@@ -521,7 +546,12 @@
           "role": "secondary",
           "reason": "At higher speeds, place pieces within shorter windows."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/tetr-io.webp",
+        "source": "https://tetrio.github.io/faq/res/logo.png",
+        "credit": "TETR.IO wordmark · osk"
+      }
     },
     {
       "id": "tetris-effect-connected",
@@ -549,7 +579,12 @@
           "role": "secondary",
           "reason": "Connected multiplayer offers cooperative play when available to you."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/tetris-effect-connected.webp",
+        "source": "https://store.steampowered.com/app/1003590/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "dead-cells",
@@ -577,7 +612,12 @@
           "role": "secondary",
           "reason": "Notice whether a failed run suggests a useful change."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/dead-cells.webp",
+        "source": "https://store.steampowered.com/app/588650/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "hades",
@@ -605,7 +645,12 @@
           "role": "secondary",
           "reason": "Decide whether another attempt is appealing after a setback."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/hades.webp",
+        "source": "https://store.steampowered.com/app/1145360/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "ultrakill",
@@ -633,7 +678,12 @@
           "role": "secondary",
           "reason": "Try different combinations of movement and attacks."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/ultrakill.webp",
+        "source": "https://store.steampowered.com/app/1229490/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "ghostrunner",
@@ -661,7 +711,12 @@
           "role": "secondary",
           "reason": "Time movement around hazards and attacks."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/ghostrunner.webp",
+        "source": "https://store.steampowered.com/app/1139900/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "age-of-empires-2-de",
@@ -694,7 +749,12 @@
           "role": "secondary",
           "reason": "Track goals and information while the simulation continues."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/age-of-empires-2-de.webp",
+        "source": "https://store.steampowered.com/app/813780/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "minecraft",
@@ -727,7 +787,12 @@
           "role": "secondary",
           "reason": "In shared worlds, coordinate building tasks with other players."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/minecraft.webp",
+        "source": "https://mc-stage-preview.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/PDP-Box-Art_Vanilla_Standard_1920x1080.jpg",
+        "credit": "Minecraft key art · Mojang / Microsoft"
+      }
     },
     {
       "id": "portal-2",
@@ -760,7 +825,12 @@
           "role": "secondary",
           "reason": "Sequence several actions before testing a solution."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/portal-2.webp",
+        "source": "https://store.steampowered.com/app/620/",
+        "credit": "Steam store artwork"
+      }
     },
     {
       "id": "factorio",
@@ -793,7 +863,12 @@
           "role": "secondary",
           "reason": "Arrange machines and transport routes into a coherent layout."
         }
-      ]
+      ],
+      "cover": {
+        "path": "covers/factorio.webp",
+        "source": "https://store.steampowered.com/app/427520/",
+        "credit": "Steam store artwork"
+      }
     }
   ],
   "queue": [
