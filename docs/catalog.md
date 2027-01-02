@@ -23,7 +23,7 @@ Recognizing feelings and choosing how to respond to them.
 Processing information, learning and reasoning.
 
 - **Sustained attention** (`sustained-attention`) — Maintain focus on a chosen task over a bounded interval. Games: none yet.
-- **Selective attention** (`selective-attention`) — Prioritize relevant cues amid distractions. Games: [osu!mania](#game-osu-mania) (secondary).
+- **Selective attention** (`selective-attention`) — Prioritize relevant cues amid distractions. Games: [osu!mania](#game-osu-mania) (secondary), [Muse Dash](#game-muse-dash) (secondary).
 - **Attention switching** (`attention-switching`) — Shift focus between tasks or sources of information. Games: [ULTRAKILL](#game-ultrakill) (secondary), [Age of Empires II: Definitive Edition](#game-age-of-empires-2-de) (secondary).
 - **Working memory** (`working-memory`) — Hold and update a small amount of information while acting. Games: [DRAGON BALL FighterZ](#game-dragon-ball-fighterz) (secondary), [Age of Empires II: Definitive Edition](#game-age-of-empires-2-de) (secondary).
 - **Pattern recognition** (`pattern-recognition`) — Identify recurring structures or sequences. Games: [TETR.IO](#game-tetr-io) (secondary).
@@ -39,13 +39,13 @@ Processing information, learning and reasoning.
 
 Practicing movement and coordination within the game.
 
-- **Rhythm** (`rhythm`) — Align actions to a recurring beat or timing pattern. Games: [osu!mania](#game-osu-mania) (primary).
-- **Timing** (`timing`) — Execute an action in a particular window. Games: [osu!mania](#game-osu-mania) (primary), [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (primary), [Guilty Gear -Strive-](#game-guilty-gear-strive) (secondary), [DRAGON BALL FighterZ](#game-dragon-ball-fighterz) (secondary), [TETR.IO](#game-tetr-io) (secondary), [Ghostrunner](#game-ghostrunner) (secondary).
-- **Reaction** (`reaction`) — Respond to a newly observed cue. Games: [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (primary), [Street Fighter 6](#game-street-fighter-6) (secondary), [Dead Cells](#game-dead-cells) (secondary), [ULTRAKILL](#game-ultrakill) (secondary).
+- **Rhythm** (`rhythm`) — Align actions to a recurring beat or timing pattern. Games: [osu!mania](#game-osu-mania) (primary), [Muse Dash](#game-muse-dash) (primary).
+- **Timing** (`timing`) — Execute an action in a particular window. Games: [osu!mania](#game-osu-mania) (primary), [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (primary), [Guilty Gear -Strive-](#game-guilty-gear-strive) (secondary), [DRAGON BALL FighterZ](#game-dragon-ball-fighterz) (secondary), [TETR.IO](#game-tetr-io) (secondary), [Ghostrunner](#game-ghostrunner) (secondary), [Muse Dash](#game-muse-dash) (primary).
+- **Reaction** (`reaction`) — Respond to a newly observed cue. Games: [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (primary), [Street Fighter 6](#game-street-fighter-6) (secondary), [Dead Cells](#game-dead-cells) (secondary), [ULTRAKILL](#game-ultrakill) (secondary), [Muse Dash](#game-muse-dash) (secondary).
 - **Input precision** (`precision`) — Choose accurate inputs or positions. Games: [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (primary), [Ghostrunner](#game-ghostrunner) (primary).
 - **Hand coordination** (`hand-coordination`) — Coordinate inputs across fingers or hands. Games: [osu!mania](#game-osu-mania) (secondary).
-- **Movement sequencing** (`movement-sequencing`) — Execute a series of inputs in order. Games: [DRAGON BALL FighterZ](#game-dragon-ball-fighterz) (primary).
-- **Visual-motor coordination** (`visual-motor`) — Use visual information to guide an input. Games: [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (secondary), [ULTRAKILL](#game-ultrakill) (primary).
+- **Movement sequencing** (`movement-sequencing`) — Execute a series of inputs in order. Games: [DRAGON BALL FighterZ](#game-dragon-ball-fighterz) (primary), [Muse Dash](#game-muse-dash) (secondary).
+- **Visual-motor coordination** (`visual-motor`) — Use visual information to guide an input. Games: [NINJA GAIDEN: Ragebound](#game-ninja-gaiden-ragebound) (secondary), [ULTRAKILL](#game-ultrakill) (primary), [Muse Dash](#game-muse-dash) (primary).
 - **Motor consistency** (`motor-consistency`) — Repeat an input pattern reliably across attempts. Games: [osu!mania](#game-osu-mania) (secondary).
 
 ### Motivation and enjoyment
@@ -295,6 +295,21 @@ ID `factorio` · [Game source](https://www.factorio.com/)
 - **Experimentation** (secondary) — Compare alternate layouts and observe their output.
 - **Composition** (secondary) — Arrange machines and transport routes into a coherent layout.
 
+<a name="game-muse-dash"></a>
+
+### Muse Dash
+
+ID `muse-dash` · [Game source](https://store.steampowered.com/app/774171/Muse_Dash/)
+
+**Practice idea** — Try a comfortable song and difficulty. Notice whether misses come from timing or choosing the ground or air input, then repeat once if it stays enjoyable.
+
+- **Rhythm** (primary) — Attack patterns follow the music's beat.
+- **Timing** (primary) — Time attacks to the arrival of enemies on the ground and in the air.
+- **Visual-motor coordination** (primary) — Translate approaching enemies and obstacles into the appropriate input.
+- **Reaction** (secondary) — Respond to approaching cues, while learning that familiar patterns can be anticipated.
+- **Selective attention** (secondary) — Track relevant enemy and obstacle cues amid animated scenery.
+- **Movement sequencing** (secondary) — Alternate ground and air inputs through successive patterns.
+
 ## Queue
 
 The order within each status is a suggestion. Change it to suit your interests.
@@ -314,3 +329,4 @@ The order within each status is a suggestion. Change it to suit your interests.
 - **consider** · Minecraft — A low-pressure creative option in Creative mode.
 - **consider** · Portal 2 — A puzzle option, especially if cooperative play appeals.
 - **consider** · Factorio — A longer planning and systems option for later.
+- **consider** · Muse Dash — Candidate for rhythm, timing and visual-motor coordination. Try a comfortable song first.

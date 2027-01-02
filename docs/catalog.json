@@ -869,6 +869,49 @@
         "source": "https://store.steampowered.com/app/427520/",
         "credit": "Steam store artwork"
       }
+    },
+    {
+      "id": "muse-dash",
+      "title": "Muse Dash",
+      "source": "https://store.steampowered.com/app/774171/Muse_Dash/",
+      "practice": "Try a comfortable song and difficulty. Notice whether misses come from timing or choosing the ground or air input, then repeat once if it stays enjoyable.",
+      "links": [
+        {
+          "need": "rhythm",
+          "role": "primary",
+          "reason": "Attack patterns follow the music's beat."
+        },
+        {
+          "need": "timing",
+          "role": "primary",
+          "reason": "Time attacks to the arrival of enemies on the ground and in the air."
+        },
+        {
+          "need": "visual-motor",
+          "role": "primary",
+          "reason": "Translate approaching enemies and obstacles into the appropriate input."
+        },
+        {
+          "need": "reaction",
+          "role": "secondary",
+          "reason": "Respond to approaching cues, while learning that familiar patterns can be anticipated."
+        },
+        {
+          "need": "selective-attention",
+          "role": "secondary",
+          "reason": "Track relevant enemy and obstacle cues amid animated scenery."
+        },
+        {
+          "need": "movement-sequencing",
+          "role": "secondary",
+          "reason": "Alternate ground and air inputs through successive patterns."
+        }
+      ],
+      "cover": {
+        "path": "covers/muse-dash.webp",
+        "source": "https://store.steampowered.com/app/774171/",
+        "credit": "Steam store artwork"
+      }
     }
   ],
   "queue": [
@@ -946,6 +989,11 @@
       "game": "factorio",
       "status": "consider",
       "note": "A longer planning and systems option for later."
+    },
+    {
+      "game": "muse-dash",
+      "status": "consider",
+      "note": "Candidate for rhythm, timing and visual-motor coordination. Try a comfortable song first."
     }
   ]
 }
