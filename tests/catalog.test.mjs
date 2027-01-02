@@ -34,14 +34,9 @@ test('a game cannot link to the same need twice', () => {
   assert.match(validateCatalog(changed).join('\n'), /Duplicate need/);
 });
 
-test('queue entries must refer to unique games with valid statuses', () => {
-  const changed = copy();
-  changed.queue.push({ game: changed.queue[0].game, status: 'unknown', note: 'Test' });
-  changed.queue.push({ game: 'missing', status: 'next', note: 'Test' });
-  const errors = validateCatalog(changed).join('\n');
-  assert.match(errors, /Duplicate queued game/);
-  assert.match(errors, /Invalid queue status/);
-  assert.match(errors, /Unknown queued game/);
+test('catalog contains no queue data or section', () => {
+  assert.equal(Object.hasOwn(data, 'queue'), false);
+  assert.doesNotMatch(renderCatalogMarkdown(data), /^## Queue$/m);
 });
 
 test('sources must be HTTPS URLs', () => {

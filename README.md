@@ -1,13 +1,13 @@
 # Eudaimon
 
-A personal development catalog for intentional play. Eudaimon connects development needs to games, explains each connection, and maintains a flexible game queue.
+A personal development catalog for intentional play. Eudaimon connects development needs to games, explains each connection.
 
 ## Explore
 
-- [Complete catalog](docs/catalog.md) lists needs, games, links and the queue.
+- [Complete catalog](docs/catalog.md) lists needs, games and links.
 - [Project guide](docs/guide.md) explains the method, limitations and editing workflow.
 - [Catalog data](docs/catalog.json) is the source of truth.
-- The static website in [docs](docs/) offers searchable views of needs, games and the queue.
+- The static website in [docs](docs/) offers searchable views of domains, needs and games.
 
 ## Run the website locally
 

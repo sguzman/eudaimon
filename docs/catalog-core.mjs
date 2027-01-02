@@ -1,12 +1,11 @@
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const roles = new Set(['primary', 'secondary']);
-const statuses = new Set(['playing', 'next', 'consider']);
 
 export function validateCatalog(data) {
   const errors = [];
   if (!data || typeof data !== 'object' || Array.isArray(data)) return ['Catalog must be an object'];
   if (data.version !== 1) errors.push('Unsupported catalog version');
-  for (const key of ['domains', 'needs', 'games', 'queue']) {
+  for (const key of ['domains', 'needs', 'games']) {
     if (!Array.isArray(data[key])) errors.push(key + ' must be an array');
   }
   if (errors.some(e => e.endsWith('must be an array'))) return errors;
@@ -61,18 +60,6 @@ export function validateCatalog(data) {
       if (!nonempty(link.reason)) errors.push('Missing link rationale in ' + game.id);
     }
   }
-  const queued = new Set();
-  for (const item of data.queue) {
-    if (!item || typeof item !== 'object') {
-      errors.push('Invalid queue entry');
-      continue;
-    }
-    if (!games.has(item.game)) errors.push('Unknown queued game: ' + item.game);
-    if (queued.has(item.game)) errors.push('Duplicate queued game: ' + item.game);
-    queued.add(item.game);
-    if (!statuses.has(item.status)) errors.push('Invalid queue status: ' + item.game);
-    if (!nonempty(item.note)) errors.push('Missing queue note: ' + item.game);
-  }
   return errors;
 }
 
@@ -108,11 +95,6 @@ export function renderCatalogMarkdown(data) {
       lines.push('- **' + need.name + '** (' + link.role + ') — ' + link.reason);
     }
     lines.push('');
-  }
-  lines.push('## Queue', '', 'The order within each status is a suggestion. Change it to suit your interests.', '');
-  for (const item of data.queue) {
-    const game = data.games.find(g => g.id === item.game);
-    lines.push('- **' + item.status + '** · ' + game.title + ' — ' + item.note);
   }
   return lines.join('\n') + '\n';
 }

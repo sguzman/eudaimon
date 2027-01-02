@@ -38,6 +38,7 @@ test('catalog views render and cross-link through the application routes', async
     globalThis.fetch = async () => ({ ok: true, json: async () => data });
     await import('../docs/app.mjs');
     assert.match(main.innerHTML, /Play with intention/);
+    assert.doesNotMatch(main.innerHTML, /#queue/);
     location.hash = '#domains';
     events.hashchange();
     assert.match(main.innerHTML, /Development domains/);
@@ -68,7 +69,7 @@ test('catalog views render and cross-link through the application routes', async
     assert.doesNotMatch(main.querySelector('#results').innerHTML, /Dead Cells/);
     location.hash = '#queue';
     events.hashchange();
-    assert.match(main.innerHTML, /Suggested next/);
+    assert.match(main.innerHTML, /Page not found/);
     location.hash = '#guide';
     events.hashchange();
     assert.equal(main.innerHTML, 'Guide content');

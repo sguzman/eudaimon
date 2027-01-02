@@ -34,16 +34,6 @@ These are editorial hypotheses about gameplay. They are not validated measures o
 
 For variable attention or low enjoyment, a very small starting step and a clear stopping point can reduce friction. Enjoyment is worth noticing even when performance does not improve. No streak or daily minimum is required.
 
-## Read the queue
-
-| Status | Meaning |
-| --- | --- |
-| Playing | An activity already in use |
-| Next | A suggested near-term trial |
-| Consider | An option for later exploration |
-
-Queue order within each status is editable. The initial queue reflects the stated current games and suggested trials. Suggestions remain provisional until tried.
-
 ## Maintain the catalog
 
 The source of truth is [catalog.json](catalog.json). Keep IDs stable when editing names because other records refer to them.
@@ -52,7 +42,6 @@ The source of truth is [catalog.json](catalog.json). Keep IDs stable when editin
 - Add a need to `needs` with an ID, domain ID, name and description.
 - Add a game to `games` with an ID, title, HTTPS source, practice idea and one or more links.
 - Each link has a need ID, a primary or secondary role, and a specific reason.
-- Add a queue entry with a game ID, status and note if the game belongs in the queue.
 - Run `node tools/catalog.mjs --write` from the repository root, then run `node --test` and `node tools/catalog.mjs --check`.
 
 Use official game pages or publisher listings for sources when available. A source describes the game and does not validate a development outcome. Unmapped needs remain visible so future additions can address gaps.

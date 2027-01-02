@@ -22,7 +22,7 @@ function home() {
   const mapped = new Set(catalog.games.flatMap(g => g.links.map(l => l.need))).size;
   main.innerHTML = '<section class="hero"><p class="eyebrow">Personal development catalog</p>' +
     '<h1>Play with intention.</h1><p>Explore the needs you want to work on, discover games that offer relevant practice, and choose a manageable next session.</p>' +
-    '<a href="#queue">Open the game queue →</a></section>' +
+    '</section>' +
     '<h2>Development domains</h2><p class="muted">' + catalog.needs.length + ' needs · ' +
     catalog.games.length + ' games · ' + mapped + ' needs with a game link</p><div class="grid">' +
     catalog.domains.map(d => '<article class="card"><p class="eyebrow">' +
@@ -128,21 +128,6 @@ function detail(kind, id) {
   }
 }
 
-function queue() {
-  const labels = { playing: 'Playing', next: 'Suggested next', consider: 'Consider later' };
-  main.innerHTML = '<p class="eyebrow">Practice</p><h1>Game queue</h1>' +
-    '<p class="muted">A flexible order for trying games. The suggested entries are editable in the catalog.</p>' +
-    Object.entries(labels).map(([status, label]) => {
-      const items = catalog.queue.filter(q => q.status === status);
-      return '<h2>' + label + '</h2>' + (items.length ? '<ol class="detail-list">' +
-        items.map(q => {
-          const game = gameOf(q.game);
-          return '<li class="card"><div class="game-row">' + coverThumb(game, 'mini') +
-            '<div class="game-copy"><h3>' + gameLink(game) + '</h3><p>' + esc(q.note) + '</p></div></div></li>';
-        }).join('') + '</ol>' : '<p class="muted">No entries.</p>');
-    }).join('');
-}
-
 function route() {
   const hash = location.hash.slice(1) || 'home';
   if (hash === 'content') { main.focus(); return; }
@@ -158,7 +143,6 @@ function route() {
   else if (page === 'domain') domainView(id);
   else if (page === 'needs' || page === 'games') listView(page, new URLSearchParams(query).get('domain'));
   else if (page === 'need' || page === 'game') detail(page, id);
-  else if (page === 'queue') queue();
   else if (page === 'guide') main.replaceChildren(document.querySelector('#guide-template').content.cloneNode(true));
   else main.innerHTML = '<h1>Page not found</h1><p><a href="#home">Return to overview</a></p>';
   window.scrollTo(0, 0);
